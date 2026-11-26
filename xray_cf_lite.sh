@@ -652,7 +652,7 @@ build_link() {
     local uid="$1" domain="$2" proto="$3" path="$4" prefix="${5:-}"
     local ev="no" et="no" evm="no"
     case "$proto" in vless) ev="yes";; trojan) et="yes";; vmess) evm="yes";; esac
-    echo "${SUB_BASE}/${uid}/sub?domain=${domain}&epd=yes&epi=yes&egi=no&dkby=yes&ev=${ev}&et=${et}&mess=${evm}&path=$(urlencode "$path")&prefix=$(urlencode "$prefix")"
+    echo "${SUB_BASE}/${uid}/sub?domain=${domain}&epd=yes&epi=yes&egi=yes&dkby=yes&ev=${ev}&et=${et}&mess=${evm}&path=$(urlencode "$path")&prefix=$(urlencode "$prefix")"
 }
 
 gen_all_links() {
